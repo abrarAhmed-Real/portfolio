@@ -1,0 +1,65 @@
+[
+    {
+        "title": "DGIPR-Electronic Media Monitoring System",
+        "description": [
+            "Fine-tuned a CRNN model for Urdu text recognition using PyTorch, achieving a WER of 0.06",
+            "Deployed in real-time to extract text from live news streams including YouTube and DVR broadcasts",
+            "Integrated LLMs for summarizing, classifying, and performing QA on extracted news content using RAG"
+        ],
+        "tech": ["PyTorch", "FastAPI", "PostgreSQL", "Docker", "OpenCV", "Kafka", "Qdrant", "S3", "RAG", "LLMs"],
+        "github": "https://github.com/abrarAhmed-Real",
+        "demo": "https://ieeexplore.ieee.org/document/10445262"
+    },
+    {
+        "title": "Forecastly.AI",
+        "description": [
+            "Sales forecasting system utilizing Databricks with ML models including Random Forest, XGBoost, Prophet, ARIMA, SARIMA, and a hybrid model",
+            "Achieved a low Mean Squared Error (MSE) of 0.2, demonstrating high model accuracy"
+        ],
+        "tech": ["Python", "Databricks", "XGBoost", "Prophet", "ARIMA", "Pandas", "ML"],
+        "github": "https://github.com/abrarAhmed-Real",
+        "demo": ""
+    },
+    {
+        "title": "AI-Powered Conversational Agents",
+        "description": [
+            "Built AI-powered conversational agents using OpenAI GPT APIs",
+            "Developed a scam detection system and a supplier bot for dynamic product negotiation",
+            "Implemented fraud detection automation"
+        ],
+        "tech": ["OpenAI GPT", "FastAPI", "PostgreSQL", "AWS EC2", "LLMs"],
+        "github": "https://github.com/abrarAhmed-Real",
+        "demo": ""
+    },
+    {
+        "title": "ML Model Deployment Pipeline",
+        "description": [
+            "Deployed ML models via FastAPI (speech-to-text, text-to-speech, image editing)",
+            "Dockerized models on GPU containers",
+            "Automated deployment with a Jenkins CI/CD pipeline"
+        ],
+        "tech": ["FastAPI", "Docker", "Jenkins", "GPU", "MLOps", "CI/CD"],
+        "github": "https://github.com/abrarAhmed-Real",
+        "demo": ""
+    },
+    {
+        "title": "Agentic Workflow with RAG",
+        "description": [
+            "Created an agentic workflow with sub-agents using Gemini 2.0 Flash for document retrieval, RAG calls and QA",
+            "Automated agent evaluation using DeepEval and Google Vertex AI Evaluation"
+        ],
+        "tech": ["PydanticAI", "Gemini 2.0", "RAG", "DeepEval", "Vertex AI", "DSPy"],
+        "github": "https://github.com/abrarAhmed-Real",
+        "demo": ""
+    },
+    {
+        "title": "Urdu Abusive Language Detection",
+        "description": [
+            "Research project on abusive language detection in Urdu text using deep learning and attention mechanisms",
+            "Published in IEEE Access journal"
+        ],
+        "tech": ["PyTorch", "NLP", "BERT", "LSTM", "Deep Learning", "Research"],
+        "github": "https://github.com/abrarAhmed-Real",
+        "demo": "https://ieeexplore.ieee.org/document/10445262"
+    }
+]

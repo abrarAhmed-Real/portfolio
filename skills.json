@@ -1,0 +1,146 @@
+{
+    "categories": [
+        {
+            "title": "Programming Languages",
+            "skills": [
+                {
+                    "name": "Python",
+                    "icon": "fab fa-python"
+                },
+                {
+                    "name": "JavaScript",
+                    "icon": "fab fa-js"
+                },
+                {
+                    "name": "Java",
+                    "icon": "fab fa-java"
+                },
+                {
+                    "name": "C++",
+                    "icon": "fas fa-code"
+                }
+            ]
+        },
+        {
+            "title": "ML/AI Frameworks",
+            "skills": [
+                {
+                    "name": "PyTorch",
+                    "icon": "fas fa-brain"
+                },
+                {
+                    "name": "TensorFlow",
+                    "icon": "fas fa-brain"
+                },
+                {
+                    "name": "Transformers",
+                    "icon": "fas fa-brain"
+                },
+                {
+                    "name": "LangChain",
+                    "icon": "fas fa-brain"
+                },
+                {
+                    "name": "LlamaIndex",
+                    "icon": "fas fa-brain"
+                },
+                {
+                    "name": "PydanticAI",
+                    "icon": "fas fa-brain"
+                },
+                {
+                    "name": "Scikit-Learn",
+                    "icon": "fas fa-brain"
+                }
+            ]
+        },
+        {
+            "title": "Backend & Databases",
+            "skills": [
+                {
+                    "name": "FastAPI",
+                    "icon": "fas fa-server"
+                },
+                {
+                    "name": "Flask",
+                    "icon": "fas fa-server"
+                },
+                {
+                    "name": "PostgreSQL",
+                    "icon": "fas fa-database"
+                },
+                {
+                    "name": "MongoDB",
+                    "icon": "fas fa-database"
+                },
+                {
+                    "name": "MySQL",
+                    "icon": "fas fa-database"
+                },
+                {
+                    "name": "Qdrant",
+                    "icon": "fas fa-database"
+                }
+            ]
+        },
+        {
+            "title": "NLP & Computer Vision",
+            "skills": [
+                {
+                    "name": "LLMs",
+                    "icon": "fas fa-language"
+                },
+                {
+                    "name": "BERT",
+                    "icon": "fas fa-language"
+                },
+                {
+                    "name": "GPT",
+                    "icon": "fas fa-language"
+                },
+                {
+                    "name": "OpenCV",
+                    "icon": "fas fa-eye"
+                },
+                {
+                    "name": "Object Detection",
+                    "icon": "fas fa-eye"
+                },
+                {
+                    "name": "Image Classification",
+                    "icon": "fas fa-eye"
+                }
+            ]
+        },
+        {
+            "title": "Tools & Cloud",
+            "skills": [
+                {
+                    "name": "Docker",
+                    "icon": "fab fa-docker"
+                },
+                {
+                    "name": "AWS",
+                    "icon": "fab fa-aws"
+                },
+                {
+                    "name": "GCP",
+                    "icon": "fab fa-google"
+                },
+                {
+                    "name": "Git",
+                    "icon": "fab fa-git-alt"
+                },
+                {
+                    "name": "Jenkins",
+                    "icon": "fas fa-tools"
+                },
+                {
+                    "name": "MLflow",
+                    "icon": "fas fa-tools"
+                }
+            ]
+        }
+    ]
+}
+

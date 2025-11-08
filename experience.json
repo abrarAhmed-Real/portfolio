@@ -1,0 +1,37 @@
+[
+    {
+        "date": "Feb 2025 - Present",
+        "title": "Software Engineer (AI/ML)",
+        "company": "Softbuilds | Islamabad, Pakistan",
+        "description": [
+            "Used PydanticAI to create an agentic workflow with sub-agents using Gemini 2.0 Flash for document retrieval, RAG calls and QA",
+            "Automated agent evaluation using DeepEval and Google Vertex AI Evaluation",
+            "Built FastAPI endpoints for legal document classification using Gemini model",
+            "Performed prompt optimization using DSPy and Google Vertex AI Prompt Optimizer",
+            "Set up APScheduler to fetch and index files from GCP buckets for RAG URL mapping"
+        ]
+    },
+    {
+        "date": "Feb 2024 - Feb 2025",
+        "title": "ML Engineer",
+        "company": "K2X Tech | Peshawar, Pakistan",
+        "description": [
+            "Worked on cutting-edge AI projects, fine-tuning models for tasks like text recognition, object detection, sentiment analysis, image generation, chatbots, virtual assistants, and generative AI using LLMs",
+            "Built AI-powered conversational agents using OpenAI GPT APIs",
+            "Designed backend systems with FastAPI and PostgreSQL",
+            "Deployed ML models via FastAPI, dockerized on GPU containers, and automated with Jenkins CI/CD pipeline"
+        ]
+    },
+    {
+        "date": "Aug 2022 - Feb 2024",
+        "title": "Research Assistant",
+        "company": "DIP LAB ICUP | Peshawar, Pakistan",
+        "description": [
+            "Collaborated with supervisor for the creation and preprocessing of large-scale datasets for NLP tasks, including dataset for Urdu abusive language detection",
+            "Conducted research and experiments with advanced AI algorithms including ANN, RNN, CNN, LSTM, BERT, GPT",
+            "Applied NLP techniques such as sentiment analysis, Named Entity Recognition (NER), zero-shot classification, and Part-of-Speech (POS) tagging",
+            "Published research article on machine learning techniques",
+            "Reviewed academic manuscripts in the NLP field"
+        ]
+    }
+]
